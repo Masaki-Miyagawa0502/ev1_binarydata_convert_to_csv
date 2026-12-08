@@ -201,7 +201,7 @@ bool decode_frame(const std::vector<std::uint8_t>& bytes,
         put(record, "minute", bytes[position + 67]);
         put(record, "second", bytes[position + 68]);
         put(record, "subsec_raw", bytes[position + 69]);
-        put(record, "subsec_sec", bytes[position + 69] * 0.1);
+        put(record, "subsec_sec", bytes[position + 69] * 0.2);
         put(record, "device_timestamp_ms", read_u32(bytes, position + 70));
         return true;
     }
